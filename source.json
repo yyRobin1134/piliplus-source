@@ -19,6 +19,15 @@
       "versions": [
         {
           "version": "2.2.1",
+          "buildVersion": "5875",
+          "date": "2026-12-07T16:26:39Z",
+          "localizedDescription": "PiliPlus v2.2.1-fork.5875",
+          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5875/PiliPlus-custom-ios-unsigned.ipa",
+          "size": 25109932,
+          "minOSVersion": "14.0"
+        },
+        {
+          "version": "2.2.1",
           "buildVersion": "5872",
           "date": "2026-11-29T15:45:22Z",
           "localizedDescription": "PiliPlus v2.2.1-fork.5872",
@@ -97,15 +106,6 @@
           "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.0.2-fork.5794/PiliPlus-custom-ios-unsigned.ipa",
           "size": 25009424,
           "minOSVersion": "14.0"
-        },
-        {
-          "version": "2.2.0",
-          "buildVersion": "5785",
-          "date": "2026-11-03T01:13:10Z",
-          "localizedDescription": "PiliPlus v2.2.0.1-fork.5785",
-          "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.0.1-fork.5785/PiliPlus-custom-ios-unsigned.ipa",
-          "size": 24994499,
-          "minOSVersion": "14.0"
         }
       ],
       "appPermissions": {
@@ -115,10 +115,10 @@
         }
       },
       "version": "2.2.1",
-      "versionDate": "2026-11-29T15:45:22Z",
-      "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5872/PiliPlus-custom-ios-unsigned.ipa",
-      "size": 25139164,
-      "versionDescription": "PiliPlus v2.2.1-fork.5872"
+      "versionDate": "2026-12-07T16:26:39Z",
+      "downloadURL": "https://github.com/lemonteaau/PiliPlus/releases/download/v2.2.1-fork.5875/PiliPlus-custom-ios-unsigned.ipa",
+      "size": 25109932,
+      "versionDescription": "PiliPlus v2.2.1-fork.5875"
     }
   ],
   "news": []
